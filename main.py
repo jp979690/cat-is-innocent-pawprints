@@ -135,8 +135,8 @@ def draw_cat(draw):
             draw.line([cx + sign * 62, 500 + dy,
                        cx + sign * 168, 500 + dy + tilt],
                       fill=INK, width=4)
-    # Halo, because of course.
-    draw.ellipse([cx - 86, 222, cx + 86, 268], outline=HALO, width=16)
+    # Halo, tilted a touch — innocence, but make it fashion.
+    draw.ellipse([cx - 92, 216, cx + 80, 264], outline=HALO, width=16)
     # Front legs straight down, paws together like a choirboy —
     # except the left paw, which is still wearing the paint.
     for sign, color in ((-1, RED), (1, CREAM)):
